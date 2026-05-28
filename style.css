@@ -1,0 +1,48 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+#sce {
+
+    background-color: #000000;
+}
+.rt {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    font-size: 25px;
+}
+.uy {
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    font-size: 15px;
+    gap: 10px;
+}
+.df {
+    padding:100px 50px;
+    background-color: #191B1C;
+}
+.er{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+}
+.qw {
+    margin-top: 50px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+    top: 0;
+    z-index: 0;
+    
+}
